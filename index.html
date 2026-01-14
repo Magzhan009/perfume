@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Frontend Mentor | Product preview card component</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .attribution {
+        font-size: 11px;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+  </head>
+  <body
+    class="bg-zinc-400 m-0 p-0 flex min-h-screen items-center justify-center"
+  >
+    <div
+      class="container flex flex-col md:flex-row w-[600px] bg-white rounded-lg"
+    >
+      <div class="first">
+        <img
+          class="w-[600px] md:w-auto"
+          src="./images/image-product-desktop.jpg"
+          alt="Gabrielle Essence Eau De Parfum"
+        />
+      </div>
+      <div class="second w-[600px]">
+        <p class="opacity-30 p-5">Perfume</p>
+
+        <h1 class="text-4xl pl-5">
+          Gabrielle<br />
+          Essence Eau De Parfum
+        </h1>
+
+        <p class="opacity-60 pl-5 pt-5">
+          A floral, solar and voluptuous interpretation composed by Olivier
+          Polge, Perfumer-Creator for the House of CHANEL.
+        </p>
+        <div class="price flex items-center pt-5">
+          <h1 class="pl-5 pt-5 text-3xl text-green-800 font-bold">$149.99</h1>
+          <p class="pl-3 opacity-60"><del>$169.99</del></p>
+        </div>
+        <button
+          class="text-white bg-green-800 rounded-sm p-3 w-[250px] ml-5 mt-5"
+        >
+          Add to Cart
+        </button>
+      </div>
+    </div>
+  </body>
+</html>
